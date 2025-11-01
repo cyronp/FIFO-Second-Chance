@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fifo Second Chance</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="modal-container" id="modal">
+      <div class="info-modal">
+        <button class="close-button" id="closeModal">&times;</button>
+        <h1 class="info-title">FIFO Second Chance Com Futebol</h1>
+        <p class="info-desc">
+          Os <span>Jogadores</span> <span class="emoji">🧑</span> são os
+          processos
+        </p>
+        <p class="info-desc">
+          As <span>Estrelas</span> <span class="emoji">⭐</span> são o bit de
+          referência
+        </p>
+        <p class="info-desc">A <span>Reserva</span> seria como o SWAP</p>
+        <p class="info-desc">
+          A Ação de <span>Mover jogador para reserva</span> simulará como
+          funciona o algoritmo
+        </p>
+        <p class="info-desc">
+          A Ação de <span>Adicionar estrela para jogar</span> simulará como
+          funciona os bits de identificação
+        </p>
+      </div>
+    </div>
+    <button class="info-button" id="infoButton">?</button>
+    <div class="buttons-container">
+      <button class="control-button" onclick="fifo_movement()">Mover jogador <br />para reserva</button>
+      <button class="priority-button">
+        Adicionar estrela <br />para jogador
+      </button>
+    </div>
+    <div class="reserva">
+      <p class="reserva-title">RESERVA</p>
+      <div class="player-in-reserva" id="reserva_campo">
+        <div class="player">
+          <div class="player-emoji">⚽</div>
+          <div class="star">⭐</div>
+        </div>
+        <div class="player">
+          <div class="player-emoji">⚽</div>
+          <div class="star">⭐</div>
+        </div>
+        <div class="player">
+          <div class="player-emoji">⚽</div>
+          <div class="star">⭐</div>
+        </div>
+        <div class="player">
+          <div class="player-emoji">⚽</div>
+          <div class="star">⭐</div>
+        </div>
+      </div>
+    </div>
+    <div class="game-border">
+      <div class="circle"></div>
+      <div class="mini-circle"></div>
+      <div class="gol-circle"></div>
+      <div class="gol-border"></div>
+      <div class="gol-mini-border"></div>
+      <div class="players-container" id="campo_jogo"></div>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>

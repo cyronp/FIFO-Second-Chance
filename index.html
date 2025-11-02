@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -19,7 +19,7 @@
           As <span>Estrelas</span> <span class="emoji">⭐</span> são o bit de
           referência
         </p>
-        <p class="info-desc">A <span>Reserva</span> seria como o SWAP</p>
+        <p class="info-desc">A <span>Reserva</span> seria como a memória</p>
         <p class="info-desc">
           A Ação de <span>Mover jogador para reserva</span> simulará como
           funciona o algoritmo
@@ -31,9 +31,37 @@
       </div>
     </div>
     <button class="info-button" id="infoButton">?</button>
+
+    <div class="stats-panel">
+      <h2>Estatísticas</h2>
+      <div class="stats-grid">
+        <div class="stat-item">
+          <span class="stat-label">Movimentos:</span>
+          <span class="stat-value" id="moveCount">0</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-label">Segundas Chances:</span>
+          <span class="stat-value" id="secondChanceCount">0</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-label">Expulsões:</span>
+          <span class="stat-value" id="evictionCount">0</span>
+        </div>
+      </div>
+      <div class="log-container">
+        <h3>Log de Eventos</h3>
+        <div class="log-content" id="logContent">
+          <p class="log-entry">Aguardando ação</p>
+        </div>
+      </div>
+      <button class="reset-button" id="resetButton">Resetar Simulação</button>
+    </div>
+
     <div class="buttons-container">
-      <button class="control-button" onclick="fifo_movement()">Mover jogador <br />para reserva</button>
-      <button class="priority-button">
+      <button class="control-button" id="moveButton">
+        Mover jogador <br />para reserva
+      </button>
+      <button class="priority-button" id="priorityButton">
         Adicionar estrela <br />para jogador
       </button>
     </div>

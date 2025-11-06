@@ -149,7 +149,7 @@ function addStar() {
 
   if (player.bit === 1) {
     addLog(
-      `ℹJogador ${player.emoji} na posição ${idx + 1} já tem estrela!`,
+      `Jogador ${player.emoji} na posição ${idx + 1} já tem estrela!`,
       ""
     );
   } else {
@@ -272,7 +272,7 @@ async function fifo_movement() {
 
         await wait(600);
       } else {
-        addLog(`ℹNão há jogadores na reserva para entrar.`, "");
+        addLog(`Não há jogadores na reserva para entrar.`, "");
       }
 
       reserva_players.push(evicted);
